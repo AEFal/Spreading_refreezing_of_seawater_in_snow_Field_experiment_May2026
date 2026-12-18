@@ -3,5 +3,7 @@ This repository contains the code related to the flooding experiment conducted i
 The repository contains notebooks to reproduce SMP analysis, ice core and snow pit plots, and other figures intended for publication. 
 
 Authors
+
 Alicia Ewing-Fallows
+
 Lai Wei (SMP initial code) 
