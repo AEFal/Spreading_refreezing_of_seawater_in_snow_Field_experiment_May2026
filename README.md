@@ -4,4 +4,5 @@ The repository contains notebooks to reproduce SMP analysis, ice core and snow p
 
 Authors \
 Alicia Ewing-Fallows \
-Lai Wei (SMP initial code) 
+Lai Wei (SMP initial code) \
+Janna Ruckert (Infrared) 
